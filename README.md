@@ -118,9 +118,9 @@ Run:
 sudo ./example
 ```
 
-Demo video:
+🎬Demo video:
 
-[🎬 Demo 1 - Basic Countdown from 1000 to 0](videos/demo_1_basic_countdown_1000_to_0.mp4)
+https://github.com/user-attachments/assets/a86cf685-48ca-4db4-8de5-18f39002c876
 
 ---
 
@@ -149,9 +149,9 @@ Run:
 sudo ./stopwatch
 ```
 
-Demo video:
+🎬Demo video:
 
-[🎬 Demo 2 - Stopwatch Blink and Turn Off](videos/demo_2_stopwatch_blink_off.mp4)
+https://github.com/user-attachments/assets/c15b3b46-c859-4cff-b0a2-5a5b96e70ae7
 
 ---
 
@@ -181,9 +181,9 @@ Run:
 sudo ./bomb_game
 ```
 
-Demo video:
+🎬Demo video:
 
-[🎬 Demo 3 - Bomb Game Success 6666](videos/demo_3_bomb_game_success_6666.mp4)
+https://github.com/user-attachments/assets/328024f1-3260-4ace-a177-155d42bd75a1
 
 Screenshot:
 
@@ -211,9 +211,9 @@ Run:
 sudo ./bomb_game
 ```
 
-Demo video:
+🎬Demo video:
 
-[🎬 Demo 4 - Bomb Game Failure 8888](videos/demo_4_bomb_game_fail_8888.mp4)
+https://github.com/user-attachments/assets/95b2cb95-34c7-4ec1-bb28-bbfea9ba8044
 
 Screenshot:
 
@@ -270,10 +270,3 @@ Fake bomb defusal game:
 ```bash
 sudo ./bomb_game
 ```
-
----
-
-## 👤 Author
-
-- Student ID: 614530003
-- Name: 吳東穎
