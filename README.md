@@ -1,4 +1,4 @@
-# 🔢 Linux Driver III - TM1637 Seven-Segment Display Project
+# 🔢 Lab10 - TM1637 Bomb Game, Stopwatch and Seven-Segment Display Demos
 
 > Raspberry Pi GPIO + TM1637 Four-Digit Seven-Segment Display Demo Project
 
