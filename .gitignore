@@ -1,0 +1,15 @@
+# Compiled executable files
+example
+stopwatch
+bomb_game
+
+# Object files
+*.o
+*.out
+
+# VS Code settings
+.vscode/
+
+# Backup files
+*~
+*.bak
